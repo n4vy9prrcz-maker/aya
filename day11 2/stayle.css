@@ -1,0 +1,79 @@
+.sec1{
+    background-image: url(parallax.jpg);
+    height: 50vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: .7;
+    position: relative;
+}
+.text{
+position:absolute ;
+top: 50%;
+left: 50%;
+transform: translate(-50% , -50%);
+background-color: black;
+color: whitesmoke;
+padding: 0px 10px 0px 10px;
+}
+.text h1 {
+padding: 0px 10px 0px 10px;
+font-size: 25px;
+letter-spacing: 10px; 
+font-family: "Lato", sans-serif;
+font-weight: lighter;
+}
+.sec2{
+    width: 65%;
+   margin: auto;
+}
+.text2{
+ color: grey;
+ line-height: 30px;
+ font-family: "Lato", sans-serif;
+}
+.italic{
+    font-style: italic;
+}
+.text2 p {
+    font-size: 15px;
+    font-weight: lighter;
+}
+.center{
+    text-align: center;
+    font-weight: lighter;
+}
+.devo{
+    color: grey;
+    display: flex;
+    justify-content: space-between;
+    line-height: 30px;
+    margin-top: 30px;
+}
+.devo div{
+    width: 45%;
+}
+.devo div img{
+    width: 100%;
+}
+.good{
+    margin: auto;
+    width: 65%;
+    margin-top: 20px;
+}
+.good .p1{
+    text-align: center;
+}
+.good .p1 , .progress p{
+font-size: 20px;
+color: rgb(68, 68, 68);
+}
+.progress p{
+    letter-spacing: 8px;
+    align-items: center;
+    display: flex;
+    justify-items: center;
+}
+.progress p span{
+    margin: 5px;
+}
